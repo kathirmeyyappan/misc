@@ -19,7 +19,8 @@
 │   │   ├── 2025_ta_feedback_2.png
 │   │   └── 2026_ta_feedback.png
 │   ├── resume.pdf
-│   └── speech_tech_paper.pdf
+│   ├── speech_tech_paper.pdf
+│   └── the_boys.png
 ├── 📁 dark-history
 │   ├── 📁 elementary-school
 │   │   └── food_fight.pdf
@@ -32,6 +33,7 @@
 └── 📁 memes
     ├── default_dance.gif
     ├── m&m.jpeg
+    ├── media_literacy.png
     ├── roger.mp4
     └── uno_reverse.gif
 ```

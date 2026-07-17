@@ -8,6 +8,8 @@
 
 ### [m&m.jpeg](https://kathirm.com/misc/memes/m%26m.jpeg)
 
+### [media_literacy.png](https://kathirm.com/misc/memes/media_literacy.png)
+
 ### [roger.mp4](https://kathirm.com/misc/memes/roger.mp4)
 
 ### [uno_reverse.gif](https://kathirm.com/misc/memes/uno_reverse.gif)
@@ -23,7 +25,8 @@
 │   │   ├── 2025_ta_feedback_2.png
 │   │   └── 2026_ta_feedback.png
 │   ├── resume.pdf
-│   └── speech_tech_paper.pdf
+│   ├── speech_tech_paper.pdf
+│   └── the_boys.png
 ├── 📁 dark-history
 │   ├── 📁 elementary-school
 │   │   └── food_fight.pdf
@@ -36,6 +39,7 @@
 └── 📁 memes  📍 YOU ARE HERE
     ├── default_dance.gif
     ├── m&m.jpeg
+    ├── media_literacy.png
     ├── roger.mp4
     └── uno_reverse.gif
 ```
