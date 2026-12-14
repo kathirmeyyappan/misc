@@ -6,6 +6,8 @@
 
 ### [race.mp4](https://kathirm.com/misc/kathir-world/race.mp4)
 
+### [trailer.mp4](https://kathirm.com/misc/kathir-world/trailer.mp4)
+
 ### [war.mp4](https://kathirm.com/misc/kathir-world/war.mp4)
 
 ## Map:
@@ -31,6 +33,7 @@
 │   └── katsura.ico
 ├── 📁 kathir-world  📍 YOU ARE HERE
 │   ├── race.mp4
+│   ├── trailer.mp4
 │   └── war.mp4
 ├── korok.mp4
 └── 📁 memes
